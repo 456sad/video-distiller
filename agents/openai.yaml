@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频蒸馏器"
+  short_description: "任意平台视频链接 → 客观证据集（帧/切镜/运镜/音轨/转写）→ 自由拆解或复刻"
+  default_prompt: "Use $video-distiller to download this video link, extract objective evidence, and analyze or replicate how the video works without rigid templates."
